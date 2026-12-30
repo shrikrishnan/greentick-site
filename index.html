@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>GreenTick: save every accepted solution to GitHub (Scaler Academy and takeUforward)</title>
+  <meta name="description" content="GreenTick is a free browser extension for Chrome and Edge. When Scaler Academy or takeUforward accepts your solution, the code and the problem are saved to your own GitHub repository.">
+  <link rel="canonical" href="https://greentick.shrikrishnan.me/">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <meta property="og:title" content="GreenTick: every accepted solution, saved to your GitHub">
+  <meta property="og:description" content="Free browser extension for Chrome and Edge. Works with Scaler Academy and takeUforward.">
+  <meta property="og:image" content="https://greentick.shrikrishnan.me/assets/og.png">
+  <meta property="og:url" content="https://greentick.shrikrishnan.me/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="28" height="28"><span>GreenTick</span></a>
+    <nav aria-label="Main">
+      <a href="#download">Download</a>
+      <a href="#demo">Demo</a>
+      <a href="#setup">Set up</a>
+      <a href="#faq">Questions</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Every accepted solution, saved to your GitHub.</h1>
+      <p class="lead">GreenTick is a free browser extension for Chrome and Edge. Solve on <strong>Scaler Academy</strong> or <strong>takeUforward</strong> as usual. When your solution is accepted, the code and the problem go to your own GitHub repository.</p>
+      <div class="actions">
+        <a class="button" href="#download">Download GreenTick</a>
+        <a class="button secondary" href="#demo">Watch the 46-second demo</a>
+      </div>
+      <p class="fine">Free and open source (MIT). Not made by or affiliated with Scaler or takeUforward.</p>
+    </section>
+
+    <section id="download" aria-labelledby="downloadTitle">
+      <h2 id="downloadTitle">Pick your site</h2>
+      <p class="intro">There is one extension per site. Install the one you use, or both.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>GreenTick for Scaler</h3>
+          <ul class="plain">
+            <li>Syncs every <em>Correct Answer</em> as you submit.</li>
+            <li><strong>Sync all solved problems</strong> with one click, including multiple-choice answers and project links.</li>
+            <li>Folders by module and class day.</li>
+          </ul>
+          <p class="note">Keep this repository private: Scaler assignments are graded. GreenTick creates it private by default.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/shrikrishnan/greentick-scaler/releases/latest">Download for Scaler</a>
+            <a class="button secondary" href="https://github.com/shrikrishnan/greentick-scaler">Source</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>GreenTick for takeUforward</h3>
+          <ul class="plain">
+            <li>Syncs every <em>Accepted</em> verdict as you submit.</li>
+            <li><strong>Sync this problem</strong> for problems you solved before installing.</li>
+            <li>Folders in takeUforward's order, such as <code>dsa/0001-two-sum/</code>.</li>
+          </ul>
+          <p class="note">Practice problems: a public repository works well as a portfolio.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/shrikrishnan/greentick-tuf/releases/latest">Download for takeUforward</a>
+            <a class="button secondary" href="https://github.com/shrikrishnan/greentick-tuf">Source</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="split" aria-labelledby="repoTitle">
+      <div>
+        <h2 id="repoTitle">Your repository fills itself</h2>
+        <ul class="plain">
+          <li>One folder per problem with your accepted code.</li>
+          <li>A README per problem with the statement, topic and difficulty.</li>
+          <li>One commit per solution, dated when you solved it, not when it was synced.</li>
+          <li>Solved a problem twice? Every accepted version is kept.</li>
+          <li>A main README lists everything you solved, with difficulty, topic and language counts.</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="assets/repo.png" alt="A GitHub repository page: the latest commit is 'Add Two Sum (Arrays, Hashing, Basic)', next to the problem README with difficulty, topics, language, runtime and the statement." width="1440" height="810" loading="lazy">
+        <figcaption>What GreenTick for takeUforward writes for one problem. Example with demo data.</figcaption>
+      </figure>
+    </section>
+
+    <section id="demo" aria-labelledby="demoTitle">
+      <h2 id="demoTitle">See it in 46 seconds</h2>
+      <p class="intro">The demo shows the takeUforward version. The Scaler version works the same way.</p>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/fqrfPRkv_TM" title="GreenTick demo video" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section id="setup" aria-labelledby="setupTitle">
+      <h2 id="setupTitle">Set up in four steps</h2>
+      <ol class="steps">
+        <li><strong>Download</strong> the zip for your site from <a href="#download">above</a> and unzip it.</li>
+        <li><strong>Load it:</strong> open <code>chrome://extensions</code> (or <code>edge://extensions</code>), turn on <em>Developer mode</em>, click <em>Load unpacked</em> and pick the unzipped folder.</li>
+        <li><strong>Sign in:</strong> click the GreenTick icon, open settings, choose <em>Sign in with GitHub</em>, approve the code on GitHub, then <em>Create or connect</em> your repository.</li>
+        <li><strong>Solve:</strong> submit as usual. A green message confirms the sync.</li>
+      </ol>
+    </section>
+
+    <section class="split" aria-labelledby="signinTitle">
+      <div>
+        <h2 id="signinTitle">Sign in without copying a token</h2>
+        <p>GreenTick shows a short code. You type it on github.com and approve. That is the same sign-in that GitHub's own tools use.</p>
+        <p>It asks for the <code>repo</code> permission, because it has to create and write your solutions repository. GitHub does not allow narrowing that to one repository. If you prefer the least access, settings also accept a fine-grained token limited to a single repository.</p>
+      </div>
+      <figure>
+        <img src="assets/settings-code.png" alt="GreenTick settings showing a GitHub sign-in code with buttons to copy the code and open GitHub." width="1800" height="1240" loading="lazy">
+        <figcaption>The sign-in code in GreenTick settings. Example with demo data.</figcaption>
+      </figure>
+    </section>
+
+    <section class="split reverse" aria-labelledby="popupTitle">
+      <div>
+        <h2 id="popupTitle">Missed one? Sync it from the popup</h2>
+        <p>Open the problem, click the GreenTick icon and choose <em>Sync this problem</em>. On Scaler you can also sync everything you have solved at once.</p>
+        <p>If GitHub cannot be reached, the solution waits in a queue and is retried every five minutes.</p>
+      </div>
+      <figure class="narrow">
+        <img src="assets/popup-synced.png" alt="The GreenTick popup: repository link, 42 synced, 0 waiting, and the message 'Added Two Sum to the upload queue'." width="720" height="660" loading="lazy">
+        <figcaption>The popup on a problem page. Example with demo data.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="privacyTitle">
+      <h2 id="privacyTitle">Where your code goes</h2>
+      <ul class="plain wide">
+        <li>GreenTick talks only to the site you solve on, with the session you are already signed in with, and to GitHub. There is no GreenTick server.</li>
+        <li>The code that is saved is read again from the site's server, never from what the page shows.</li>
+        <li>Your GitHub sign-in stays in your browser. <em>Sign out</em> in settings removes it, and you can revoke GreenTick on GitHub at any time.</li>
+      </ul>
+    </section>
+
+    <section id="faq" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">Questions</h2>
+      <details>
+        <summary>Is it in the Chrome Web Store?</summary>
+        <p>Not yet. For now you load it from the downloaded folder, as described in the four steps above. It takes about a minute.</p>
+      </details>
+      <details>
+        <summary>Can my solutions repository be private?</summary>
+        <p>Yes. The Scaler version creates a private repository by default. For takeUforward, tick <em>Make it private</em> before GreenTick creates it, or connect a private repository you already have.</p>
+      </details>
+      <details>
+        <summary>What about problems I solved before installing it?</summary>
+        <p>On Scaler, use <em>Sync all solved problems</em> in the popup. On takeUforward, open each problem and use <em>Sync this problem</em>: takeUforward has no list of solved problems that GreenTick can read.</p>
+      </details>
+      <details>
+        <summary>Does it cost anything?</summary>
+        <p>No. GreenTick is free and open source under the MIT license.</p>
+      </details>
+    </section>
+
+    <section class="closing" aria-labelledby="sourceTitle">
+      <h2 id="sourceTitle">Read the code, report a problem</h2>
+      <p>Everything GreenTick does is in two small repositories. Found a bug or a problem that did not sync? Open an issue with the problem link.</p>
+      <div class="actions">
+        <a class="button secondary" href="https://github.com/shrikrishnan/greentick-scaler/issues/new">Report a Scaler problem</a>
+        <a class="button secondary" href="https://github.com/shrikrishnan/greentick-tuf/issues/new">Report a takeUforward problem</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>GreenTick is a personal project by <a href="https://blogs.shrikrishnan.me">Shrikrishnan Balakrishnan</a>. It is not made by or affiliated with Scaler, takeUforward or GitHub.</p>
+  </footer>
+</body>
+</html>
